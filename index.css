@@ -1,0 +1,416 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  
+  
+  background-color: #f9f9f9;
+  color: #333;
+}
+.hero{
+    background-color: #f5f6f7;
+    min-height: 400;
+    text-align: center;
+
+
+    }
+
+ .hero-imatge-developer{
+    width:200px;
+    height:200px;
+    margin:20px;
+    /*alerta perquè pressuposem que la imatge és quadrada*/
+}
+.quintessential-regular {
+  font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+  font-family: "Quintessential", serif;
+}
+.navbar {
+  padding: 5px;
+  background-color: #f5f6f7; ;
+}
+.hero-inferior img{
+    width:50%;
+}
+.dark-section{
+  color:white;  
+  background-color: #1b1b32; /*color de fons de la secció fosca*/
+}
+
+
+.about-me{
+  height: 500px;
+   padding: 50px 0;
+    display: flex;
+    justify-content: center;
+}
+
+
+.about-me div{
+  max-width: 600px;
+  text-align: center;
+ 
+}
+.section-text{
+  font-size: 1vw; /*mida de la font relativa a la pantalla*/
+  padding: 15px 0; /*espaiat entre el text i el contingut*/    
+}
+
+
+
+.section-title{
+  font-size: 2.5vw; /*mida de la font relativa a la pantalla*/
+  font-family:"Quintessential", serif; /*font de la capçalera*/
+  padding: 5px 0; /*espaiat entre la capçalera i el contingut*/    
+}
+
+@media screen and (max-width: 768px) {
+   /*distribució del menu en dispositius mòbils*/
+  .navbar-brand {
+    display: none;
+  }  
+ .about-me{
+    height: 200px;
+  }
+}
+@media screen and (max-width: 768px) {
+   /*distribució del menu en dispositius mòbils*/
+  .navbar-brand {
+    display: none;
+  }  
+ 
+  /*Secció sobre mi*/
+  .about-me{
+    height: 200px;
+  }
+
+
+  /*tamany del botó */
+  .btn-responive {
+     font-size: 11px; padding: 6px 12px;
+  }
+}
+
+.white-section{
+  color:black;  
+  background-color: white; /*color de fons de la secció clara*/
+}
+
+.experiencia-title{
+  font-size:clamp(14px,2.5vw,50px);
+  font-weight: bold;
+  margin: 10px 0;
+  font-family: "Quintessential", "serif";
+  
+}
+
+.experiencia i{
+   font-size:clamp(14px,2vw,50px);
+  color: #a90404;
+  background-color:#0a0a23 ;
+  padding:10px 19px;
+  border-radius: 50%;
+
+
+}
+.experiencia{
+  padding: 40px 40px 60px 40px;
+}
+.columna{
+  margin-bottom: 10px;
+}
+
+
+.badges-contenedor{
+ font-size:clamp(12px,1.5vw,50px);
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+
+badge{
+  margin: 5px,
+}
+
+.experiencia .columna{
+  margin-bottom: 10px;
+  padding: 20px;
+  border: 2px solid #8080804d;
+  transition: all 0.3s ease-in;
+
+}
+.experiencia .columna:hover{
+  color:white;
+  background-color: #1b1b32;
+  border: 2px solid #a90404;
+}
+
+.section-title{
+  font-size:clamp(14px,2.5vw,50px); /*defineix el tamany mínim, màxim i òptim de la font*/    
+  font-family:"Quintessential", "serif"; /*font de la capçalera*/
+  padding: 5px 0; /*espaiat entre la capçalera i el contingut*/    
+}
+
+.black-text{
+  color: black;
+}
+
+.section-description{
+  font-size:clamp(14px,2vw,50px); /*defineix el tamany mínim, màxim i òptim de la font*/    
+  color: #584343;
+}
+
+.projectes {
+  padding: 40px;
+}
+
+
+.projectes img{
+  height: 100%;
+  width: 100%;
+  padding:10px;
+  border-radius: 10px;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+
+.projectes-container{
+  padding-top: 60px;
+  margin-bottom: 40px;
+}
+
+
+.overlay{
+  transition: all 0.3s ease;
+  opacity: 0;  /*transparència de la capa NO ES VEU*/
+  position: absolute;
+  top:50%;  /*al centre vertical */
+  left: 50%;   /* al centre horitzontal */
+  transform: translate(-50%, -50%);  
+  text-align: center;
+ }
+
+
+ .overlay p{
+  font-size:clamp(14px,2.5vw,30px); /*defineix el tamany mínim, màxim i òptim de la font*/    
+  margin-bottom: 0;
+ }
+
+
+.projecte {
+  position: relative;
+}
+
+
+.projecte:hover img {
+  opacity: 0.2;
+}
+
+
+.projecte:hover .overlay {
+  opacity: 1;
+}
+
+
+.overlay .icones-contenidor {
+  display: flex;
+  flex-direction: column; /*alineat en columnes del contingut*/
+  justify-content: center; /*centrat verticalment*/
+  align-items: center; /*centrat horitzontalment*/  
+}
+
+
+.overlay i {
+  color: black;
+  font-size: 60px;
+  margin: 10px;
+}
+
+.video{
+  position: relative;
+  width: 100%; /* Ajusta el div a l'ample que necessitis */
+  padding-top: 56.25%; /* Això manté una relació 16:9 (9 / 16 * 100) */
+}
+
+
+.video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.projecte h2{
+  font-size:clamp(19px,2.5vw,30px); 
+  margin: 10px 0;
+}
+
+
+.projecte p{
+  font-size:clamp(14px,2vw,25px);  
+  margin: 10px 0 30px 0px;
+}
+
+footer {
+  min-height: 500px;
+}
+
+
+.footer-logo {
+  height: 80px;
+  width: 80px;
+  margin: 10px;
+}
+
+
+.footer-text {
+  padding: 20px;
+  margin-bottom: 30px;
+  font-size:clamp(14px,2.5vw,50px); /*defineix el tamany mínim, màxim i òptim de la font*/    
+  font-family:"Quintessential", "serif"; /*font de la capçalera*/
+}
+
+
+.social-icons a {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  margin: 10px;
+  border: 2px solid white;
+  border-radius: 50%;
+  transition: all 0.2s ease-in;
+}
+
+
+.social-icons i {
+  color: white;
+  font-size: 1.5rem;
+  transition: all 0.2s ease-in;
+}
+
+
+.social-icons a:hover {
+  background-color: white;
+  border: 2px solid rgb(13, 110, 253);
+}
+
+
+.social-icons a:hover i {
+  color: black;
+}
+
+
+.drets {
+  font-size: 15px;
+  color: #aeaeae;
+  padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.producto {
+  background-color: white;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 260px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.producto {
+  position: relative;
+}
+
+.producto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: opacity 0.5s ease, transform 0.3s ease;
+  position: absolute;
+  top: 15px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.producto::before {
+  content: "";
+  display: block;
+  height: 220px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.producto .imagen1 {
+  opacity: 1;
+  z-index: 1;
+}
+
+.producto .imagen2 {
+  opacity: 0;
+  z-index: 2;
+}
+
+.producto:hover .imagen1 {
+  opacity: 0;
+  transform: scale(1.05);
+}
+
+.producto:hover .imagen2 {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.producto h3 {
+  margin: 10px 0 5px;
+  color: black;
+  font-size: 1.2em;
+}
+
+.producto p {
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+
